@@ -1,0 +1,44 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local data and personal documents (keep private files here)
+data/
+personal/
+private/
+
+# Local SQLite databases, journals, and sidecars (at any depth)
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Local conversation history and session exports
+history/
+conversations/
+conversation_history/
+sessions/
+*conversation*.json*
+*conversation*.txt
+*conversation*.md
+*chat_history*
+*conversation_history*
+history.json*
+history.txt
+
+# Editor settings
+.vscode/
